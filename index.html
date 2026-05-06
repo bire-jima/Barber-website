@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berber Shave · Traditional barber</title>
+  <!-- Google Fonts & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="#" class="logo"><span>⚔️</span> BERBER<span>SHAVE</span></a>
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact" class="book-btn">Book now</a></li>
+        </ul>
+      </nav>
+      <div class="nav-toggle" id="nav-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Timeless Berber <br>grooming rituals</h1>
+        <p>Hot towels, straight razors, and authentic Amazigh craftsmanship.</p>
+        <a href="#contact" class="btn">Book your experience</a>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services">
+      <div class="container">
+        <h2 class="section-title">Our services</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-cut"></i></div>
+            <h3>Haircut & styling</h3>
+            <p>Precision scissor cut or clipper finish, tailored to your style.</p>
+            <span class="price">From $35</span>
+          </div>
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-razor"></i></div>
+            <h3>Hot towel shave</h3>
+            <p>Traditional straight‑razor shave with steaming towels and oils.</p>
+            <span class="price">From $45</span>
+          </div>
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-beard"></i></div>
+            <h3>Beard trim & shape</h3>
+            <p>Detailed beard sculpting, hot towel, and premium balm.</p>
+            <span class="price">From $25</span>
+          </div>
+          <div class="service-card">
+            <div class="service-icon"><i class="fas fa-spa"></i></div>
+            <h3>Royal package</h3>
+            <p>Haircut + shave + facial massage + drink of your choice.</p>
+            <span class="price">$80</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+      <div class="container about-wrapper">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=600&h=400&fit=crop&auto=format" alt="Barber at work in a traditional shop" loading="lazy">
+        </div>
+        <div class="about-text">
+          <h2 class="section-title">Berber tradition</h2>
+          <p>For centuries, the Amazigh (Berber) people have valued grooming as an art of hospitality and self‑respect. Our barbers carry that legacy – each cut and shave is a ritual performed with skill, patience, and natural products.</p>
+          <p>Step into our space where leather chairs, warm towels, and mint tea await. We don’t just cut hair; we craft experiences.</p>
+          <a href="#contact" class="btn">Meet the team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / BOOKING SECTION -->
+    <section id="contact" class="contact">
+      <div class="container contact-container">
+        <div class="contact-info">
+          <h3>Visit the shop</h3>
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>32 Tizi Ouzou Street, Marrakech 40000</span>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-phone-alt"></i>
+            <span>+212 524 123 456</span>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <span>hello@berbershave.ma</span>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-clock"></i>
+            <span>Mon–Sat: 9am – 8pm<br>Sunday: Closed (family day)</span>
+          </div>
+          <!-- Optional small pattern -->
+          <div class="pattern-dots"></div>
+        </div>
+        <div class="booking-form">
+          <h3>Book your appointment</h3>
+          <form id="bookingForm">
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" name="name" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <input type="email" name="email" placeholder="Email address" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="date" name="date" required>
+              </div>
+              <div class="form-group">
+                <input type="time" name="time" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <select name="service" required>
+                <option value="" disabled selected>Select service</option>
+                <option>Haircut & styling</option>
+                <option>Hot towel shave</option>
+                <option>Beard trim & shape</option>
+                <option>Royal package</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea name="message" rows="2" placeholder="Additional notes (optional)"></textarea>
+            </div>
+            <button type="submit" class="btn">Confirm booking</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; 2025 Berber Shave. All rights reserved. Crafted with tradition.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
